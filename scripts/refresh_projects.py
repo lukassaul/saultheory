@@ -5,6 +5,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import quote, urlparse
 from concurrent.futures import ThreadPoolExecutor
 from html import unescape
+from datetime import datetime, timezone
 import json, base64, os, re, sys
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -55,25 +56,36 @@ def project(repo):
         url=verified_site(candidate)
     if not url:url=repo["html_url"]+"#readme"
     return {"name":repo["name"],"description":desc,"url":url,"repository":repo["html_url"],"pushed_at":repo["pushed_at"]}
+def cutoff_for(config):
+    now=datetime.now(timezone.utc)
+    year=now.year-config.get("years",2)
+    try:return now.replace(year=year).isoformat().replace("+00:00","Z")
+    except ValueError:return now.replace(year=year,day=28).isoformat().replace("+00:00","Z")
 def collect(config):
     owner=config["owner"];kind="orgs" if config["type"]=="org" else "users"
-    repos=api(f"/{kind}/{quote(owner)}/repos?type=public&sort=pushed&direction=desc&per_page=50")
-    if not isinstance(repos,list):raise ValueError("Invalid repository response")
-    public=[r for r in repos if r.get("private") is False and r.get("visibility","public")=="public" and not r.get("archived") and not r.get("disabled") and r["name"] not in config.get("exclude",[])]
+    cutoff=cutoff_for(config)
+    repos=[];page=1
+    while True:
+        batch=api(f"/{kind}/{quote(owner)}/repos?type=public&sort=pushed&direction=desc&per_page=100&page={page}")
+        if not isinstance(batch,list):raise ValueError("Invalid repository response")
+        repos.extend(batch)
+        if len(batch)<100 or (batch[-1].get("pushed_at") or "")<cutoff:break
+        page+=1
+    public=[r for r in repos if r.get("private") is False and r.get("visibility","public")=="public" and not r.get("archived") and not r.get("disabled") and r["name"] not in config.get("exclude",[]) and (r.get("pushed_at") or "")>=cutoff]
     public.sort(key=lambda r:r.get("pushed_at") or "",reverse=True)
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        return list(pool.map(project,public[:config.get("limit",5)]))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return list(pool.map(project,public))
 def main():
     old=json.loads(OUT.read_text()) if OUT.exists() else []
     previous={g["owner"]:g for g in old}
     def update(config):
-        group={"heading":config["heading"],"owner":config["owner"],"projects":[]}
+        group={"heading":config["heading"],"owner":config["owner"],"visible_limit":config.get("visible_limit",10),"projects":[]}
         try:
             group["projects"]=collect(config)
             print(config["heading"]+": "+str(len(group["projects"]))+" public repositories")
         except Exception as exc:
             print(f"WARNING: {config['heading']}: {exc}; preserving previous snapshot",file=sys.stderr)
-            group["projects"]=previous.get(group["owner"],{}).get("projects",[])
+            group["projects"]=[p for p in previous.get(group["owner"],{}).get("projects",[]) if (p.get("pushed_at") or "")>=cutoff_for(config)]
         return group
     with ThreadPoolExecutor(max_workers=3) as pool:groups=list(pool.map(update,SOURCES))
     OUT.write_text(json.dumps(groups,ensure_ascii=False,indent=2)+"\n")

@@ -2,6 +2,7 @@
   {
     "heading": "Lukas Saul · Hefei University of Technology",
     "owner": "lukassaul",
+    "visible_limit": 10,
     "projects": [
       {
         "name": "space-nose-consortium",
@@ -37,12 +38,125 @@
         "url": "https://github.com/lukassaul/decentralized-clock#readme",
         "repository": "https://github.com/lukassaul/decentralized-clock",
         "pushed_at": "2026-12-10T03:46:29Z"
+      },
+      {
+        "name": "cathedralOS",
+        "description": "An art fork of TempleOS",
+        "url": "https://github.com/lukassaul/cathedralOS#readme",
+        "repository": "https://github.com/lukassaul/cathedralOS",
+        "pushed_at": "2026-12-10T01:42:44Z"
+      },
+      {
+        "name": "gyron-lean",
+        "description": "Lean 4 formalization: Maxwell, Madelung and linearized GR from the gyron fluid",
+        "url": "https://github.com/lukassaul/gyron-lean#readme",
+        "repository": "https://github.com/lukassaul/gyron-lean",
+        "pushed_at": "2026-12-09T12:21:47Z"
+      },
+      {
+        "name": "parker",
+        "description": "Data analysts of Parker Solar Probe and friends.",
+        "url": "https://github.com/lukassaul/parker#readme",
+        "repository": "https://github.com/lukassaul/parker",
+        "pushed_at": "2026-12-08T23:02:52Z"
+      },
+      {
+        "name": "ibex",
+        "description": "More IBEX data analysis",
+        "url": "https://github.com/lukassaul/ibex#readme",
+        "repository": "https://github.com/lukassaul/ibex",
+        "pushed_at": "2026-12-08T23:02:39Z"
+      },
+      {
+        "name": "voyager-survey",
+        "description": "A systematic survey of public Voyager 1 & 2 data, focused on the outer heliosphere:",
+        "url": "https://github.com/lukassaul/voyager-survey#readme",
+        "repository": "https://github.com/lukassaul/voyager-survey",
+        "pushed_at": "2026-12-08T21:27:13Z"
+      },
+      {
+        "name": "saulsystems",
+        "description": "Saul Systems Art",
+        "url": "https://saulsystems.art/",
+        "repository": "https://github.com/lukassaul/saulsystems",
+        "pushed_at": "2026-12-08T20:31:00Z"
+      },
+      {
+        "name": "mechanical-orchestra",
+        "description": "Some recursive music producing tools",
+        "url": "https://github.com/lukassaul/mechanical-orchestra#readme",
+        "repository": "https://github.com/lukassaul/mechanical-orchestra",
+        "pushed_at": "2026-12-08T06:21:45Z"
+      },
+      {
+        "name": "gaia-harmonic-survey",
+        "description": "An agnostic, exploratory spatial-spectral decomposition of the celestial sphere using the Gaia catalogue.",
+        "url": "https://skyharmonics.org/",
+        "repository": "https://github.com/lukassaul/gaia-harmonic-survey",
+        "pushed_at": "2026-12-06T00:32:24Z"
+      },
+      {
+        "name": "gyton-solitons-sim",
+        "description": "Soliton simulations for the gyron model",
+        "url": "https://github.com/lukassaul/gyton-solitons-sim#readme",
+        "repository": "https://github.com/lukassaul/gyton-solitons-sim",
+        "pushed_at": "2026-12-02T18:38:36Z"
+      },
+      {
+        "name": "gyron-vortex-solitons",
+        "description": "Code for modelling vortices in a spin fluid toward analog models of subspace mechanics",
+        "url": "https://github.com/lukassaul/gyron-vortex-solitons#readme",
+        "repository": "https://github.com/lukassaul/gyron-vortex-solitons",
+        "pushed_at": "2026-11-22T05:39:54Z"
+      },
+      {
+        "name": "rocks-to-space",
+        "description": "This project proposes a project of directed panspermia in our galaxy for the goal of survival of carbon based life",
+        "url": "https://github.com/lukassaul/rocks-to-space#readme",
+        "repository": "https://github.com/lukassaul/rocks-to-space",
+        "pushed_at": "2026-11-17T12:26:17Z"
+      },
+      {
+        "name": "soliton-search",
+        "description": "A kinetic equation research project",
+        "url": "https://github.com/lukassaul/soliton-search#readme",
+        "repository": "https://github.com/lukassaul/soliton-search",
+        "pushed_at": "2026-10-18T18:02:00Z"
+      },
+      {
+        "name": "correlia",
+        "description": "Geospatial correlation-study database and toolchains",
+        "url": "https://github.com/lukassaul/correlia#readme",
+        "repository": "https://github.com/lukassaul/correlia",
+        "pushed_at": "2026-10-13T06:48:34Z"
+      },
+      {
+        "name": "communistchess",
+        "description": "Chess variant game",
+        "url": "https://github.com/lukassaul/communistchess#readme",
+        "repository": "https://github.com/lukassaul/communistchess",
+        "pushed_at": "2026-02-04T22:01:59Z"
+      },
+      {
+        "name": "logbin-backend",
+        "description": "",
+        "url": "https://github.com/lukassaul/logbin-backend#readme",
+        "repository": "https://github.com/lukassaul/logbin-backend",
+        "pushed_at": "2025-12-28T07:30:42Z"
+      },
+      {
+        "name": "truth-it2",
+        "description": "Private dev. repo for V2 truth it network",
+        "url": "https://github.com/lukassaul/truth-it2#readme",
+        "repository": "https://github.com/lukassaul/truth-it2",
+        "pushed_at": "2025-07-05T13:42:35Z"
       }
     ]
   },
   {
     "heading": "Vermont Secure Computing",
     "owner": "Vermont-Secure-Computing",
+    "visible_limit": 10,
     "projects": [
       {
         "name": "solb.in",
@@ -78,6 +192,104 @@
         "url": "https://sovereigntime.org/",
         "repository": "https://github.com/Vermont-Secure-Computing/decentralized-clock",
         "pushed_at": "2026-12-14T20:27:52Z"
+      },
+      {
+        "name": "skeleton-wallet",
+        "description": "A universal browser plugin wallet with absolute minimal function and no key custody.",
+        "url": "https://skeletonwallet.org/",
+        "repository": "https://github.com/Vermont-Secure-Computing/skeleton-wallet",
+        "pushed_at": "2026-12-14T20:04:06Z"
+      },
+      {
+        "name": "LOOM",
+        "description": "Recovered LOOM artifacts and Ascillian computational fragments. Department of Psychohistory, Streeling University, Trantor. Archival reconstruction, cryptographic provenance,…",
+        "url": "https://streeling.academy/",
+        "repository": "https://github.com/Vermont-Secure-Computing/LOOM",
+        "pushed_at": "2026-12-14T20:02:33Z"
+      },
+      {
+        "name": "lifebeyondearth.org",
+        "description": "Journal of Life Beyond Earth - Website and Infrastructure",
+        "url": "https://github.com/Vermont-Secure-Computing/lifebeyondearth.org#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/lifebeyondearth.org",
+        "pushed_at": "2026-11-18T01:31:03Z"
+      },
+      {
+        "name": "predictsol",
+        "description": "Prediction market with tradeable tokens",
+        "url": "https://github.com/Vermont-Secure-Computing/predictsol#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/predictsol",
+        "pushed_at": "2026-11-16T01:55:22Z"
+      },
+      {
+        "name": "lucky-cat-terminal",
+        "description": "crypto POS system",
+        "url": "https://github.com/Vermont-Secure-Computing/lucky-cat-terminal#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/lucky-cat-terminal",
+        "pushed_at": "2026-11-10T01:05:37Z"
+      },
+      {
+        "name": "suibazaar",
+        "description": "An implementation of hte openbazaar concept in move on the sui platform",
+        "url": "https://github.com/Vermont-Secure-Computing/suibazaar#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/suibazaar",
+        "pushed_at": "2026-10-28T06:23:32Z"
+      },
+      {
+        "name": "openbazaar",
+        "description": "Prototype openbazaar market on a solana contract",
+        "url": "https://github.com/Vermont-Secure-Computing/openbazaar#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/openbazaar",
+        "pushed_at": "2026-10-23T14:22:08Z"
+      },
+      {
+        "name": "simple-sui-escrow",
+        "description": "Simple SUI escrow",
+        "url": "https://github.com/Vermont-Secure-Computing/simple-sui-escrow#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/simple-sui-escrow",
+        "pushed_at": "2026-10-01T08:58:54Z"
+      },
+      {
+        "name": "offline-linux",
+        "description": "An operating system with modern tools but with networking disabled at the kernel level",
+        "url": "https://github.com/Vermont-Secure-Computing/offline-linux#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/offline-linux",
+        "pushed_at": "2026-09-16T18:14:32Z"
+      },
+      {
+        "name": "simple-solana-escrow",
+        "description": "A simple and completely decentralized two party escrow system for civilized commerce in the Web3 world.",
+        "url": "https://github.com/Vermont-Secure-Computing/simple-solana-escrow#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/simple-solana-escrow",
+        "pushed_at": "2026-09-15T05:04:33Z"
+      },
+      {
+        "name": "fscb",
+        "description": "free state central bank",
+        "url": "https://github.com/Vermont-Secure-Computing/fscb#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/fscb",
+        "pushed_at": "2026-01-08T00:55:02Z"
+      },
+      {
+        "name": "fscb-real-web",
+        "description": "Free state central bank, real web version",
+        "url": "https://github.com/Vermont-Secure-Computing/fscb-real-web#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/fscb-real-web",
+        "pushed_at": "2026-01-08T00:22:42Z"
+      },
+      {
+        "name": "vericeive-plugin",
+        "description": "Tags: crypto, woocommerce, payments, vericeive, bitcoin",
+        "url": "https://github.com/Vermont-Secure-Computing/vericeive-plugin#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/vericeive-plugin",
+        "pushed_at": "2025-11-07T08:37:47Z"
+      },
+      {
+        "name": "2crow",
+        "description": "Decentralized Escrow",
+        "url": "https://github.com/Vermont-Secure-Computing/2crow#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/2crow",
+        "pushed_at": "2025-01-27T09:30:52Z"
       }
     ]
   }
