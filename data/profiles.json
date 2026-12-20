@@ -1,5 +1,26 @@
 [
-  {"name":"ResearchGate","url":"https://www.researchgate.net/profile/Lukas-Saul"},
-  {"name":"Academia.edu","url":"https://hfute.academia.edu/lukassaul"},
-  {"name":"ORCID","url":"https://orcid.org/0000-0001-5725-6961"}
+  {
+    "name": "ResearchGate",
+    "url": "https://www.researchgate.net/profile/Lukas-Saul"
+  },
+  {
+    "name": "Academia.edu",
+    "url": "https://hfute.academia.edu/lukassaul"
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/in/lukas-saul-080839342"
+  },
+  {
+    "name": "ORCID · 0000-0001-5725-6961",
+    "url": "https://orcid.org/0000-0001-5725-6961"
+  },
+  {
+    "name": "ORCID · 0009-0004-1822-2135",
+    "url": "https://orcid.org/0009-0004-1822-2135"
+  },
+  {
+    "name": "Google Scholar",
+    "url": "https://scholar.google.com/citations?user=FdpW8GIAAAAJ&hl=en&oi=ao"
+  }
 ]
