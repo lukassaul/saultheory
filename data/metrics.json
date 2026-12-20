@@ -1,0 +1,89 @@
+{
+  "research": {
+    "source": "OpenAlex",
+    "authors": [
+      "A5010095699",
+      "A5000157684",
+      "A5165958890",
+      "A5012585643"
+    ],
+    "as_of": "2026-12-20",
+    "works": 86,
+    "citations": 2246,
+    "h_index": 18,
+    "yearly": [
+      {
+        "year": 2017,
+        "citations": 99
+      },
+      {
+        "year": 2018,
+        "citations": 107
+      },
+      {
+        "year": 2019,
+        "citations": 146
+      },
+      {
+        "year": 2020,
+        "citations": 86
+      },
+      {
+        "year": 2021,
+        "citations": 90
+      },
+      {
+        "year": 2022,
+        "citations": 128
+      },
+      {
+        "year": 2023,
+        "citations": 124
+      },
+      {
+        "year": 2024,
+        "citations": 73
+      },
+      {
+        "year": 2025,
+        "citations": 131
+      },
+      {
+        "year": 2026,
+        "citations": 144
+      }
+    ]
+  },
+  "github": {
+    "source": "GitHub public event feed",
+    "as_of": "2026-12-20",
+    "days": 28,
+    "limited": false,
+    "bins": [
+      {
+        "label": "2026-11-23",
+        "personal": 0,
+        "vermont": 8
+      },
+      {
+        "label": "2026-11-30",
+        "personal": 52,
+        "vermont": 37
+      },
+      {
+        "label": "2026-12-07",
+        "personal": 50,
+        "vermont": 7
+      },
+      {
+        "label": "2026-12-14",
+        "personal": 16,
+        "vermont": 21
+      }
+    ],
+    "totals": {
+      "personal": 118,
+      "vermont": 73
+    }
+  }
+}

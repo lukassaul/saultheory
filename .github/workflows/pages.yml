@@ -29,13 +29,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/refresh_projects.py
+      - name: Refresh research and GitHub metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/refresh_metrics.py
       - name: Preserve latest successful links
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/trending.json data/projects.json
+          git add data/trending.json data/projects.json data/metrics.json
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh physics and public projects"
+            git commit -m "Refresh physics, projects and research metrics"
             git push
           fi
       - name: Generate the static site

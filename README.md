@@ -20,6 +20,7 @@ Each source appears as exactly one title hyperlink. The Recent work section list
 - `data/recent-work.json`: add objects with title, URL, date and optional description. Manually supplied updates appear above automatically refreshed GitHub projects.
 - `data/project-sources.json`: configure GitHub owners, headings, time windows, visible limits and exclusions.
 - `data/projects.json`: automatic project snapshot.
+- `data/metrics.json`: yearly citations and h-index computed from deduplicated OpenAlex works across four identified author records; public push events from the GitHub user and organization feeds in a rolling four-week window. OpenAlex is not Google Scholar, and public push events are not commits. Both are refreshed automatically and retain their most recent snapshot on fetch failure. An optional OPENALEX_API_KEY repository secret can be supplied if OpenAlex rate limits anonymous requests.
 - `data/archive.json`: 54 articles recovered from the original public WordPress API, with date, title, original permalink, introduction, and HTML body. Add new entries in this format.
 - `data/images-*.json`: encoded copies of 79 original images and equations used by archived writing.
 - `data/trending.json`: auto-updated; no manual edits needed.
@@ -32,6 +33,7 @@ Requires Node.js 22+ and Python 3.12+; no package installation.
 
     python scripts/refresh_trending.py
     python scripts/refresh_projects.py
+    python scripts/refresh_metrics.py
     node scripts/build.mjs
     python -m http.server 8000 --directory _site
 
