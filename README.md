@@ -12,6 +12,7 @@ The workflow runs on pushes to main, on demand, and every two hours. It fetches:
 - Phys.org: first story in the site's own Rank / Last day physics list.
 - Anton Petrov, Sabine Hossenfelder, Alexander Unzicker: latest public YouTube Atom upload.
 - John Carlos Baez: first entry in his WordPress RSS feed.
+- Stephen Wolfram: latest post from the official Stephen Wolfram Writings RSS feed.
 
 Each source appears as exactly one title hyperlink. The Recent work section lists every public repository pushed within the previous two years per configured GitHub owner (ten visible by default; expand to see the rest), excluding archived repositories and the Saul Theory site itself. Projects link to the repository homepage, then GitHub Pages when available, otherwise the repository README. On fetch failures, it retains the previous successful link rather than showing a guessed or broken URL. GitHub's scheduled runs may be delayed; scheduled workflows in inactive public repositories may be disabled.
 

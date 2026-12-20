@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the five links. No third-party keys, only public feeds/site."""
+"""Refresh the configured links. No third-party keys, only public feeds/site."""
 import json, sys, re, html
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
@@ -17,6 +17,7 @@ SOURCES = [
   ("Sabine Hossenfelder", "https://www.youtube.com/feeds/videos.xml?channel_id=UC1yNl2E66ZzKApQdRuTQ4tw", "atom"),
   ("Alexander Unzicker", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2r6quRlj_KdT7QBPjB3GsA", "atom"),
   ("John Carlos Baez", "https://johncarlosbaez.wordpress.com/feed/", "rss"),
+  ("Stephen Wolfram", "https://writings.stephenwolfram.com/feed/", "rss"),
 ]
 NS = {"atom": "http://www.w3.org/2005/Atom"}
 def fetch(url):
@@ -69,7 +70,7 @@ def update(s):
 def main():
     old=json.loads(OUT.read_text()) if OUT.exists() else []
     previous={v["source"]:v for v in old}
-    with ThreadPoolExecutor(max_workers=5) as pool:results=list(pool.map(update,SOURCES))
+    with ThreadPoolExecutor(max_workers=len(SOURCES)) as pool:results=list(pool.map(update,SOURCES))
     rows=[]
     for name,value,err in results:
         if value:
@@ -79,5 +80,5 @@ def main():
         else:
             print(f"WARNING: {name}: {err}; no previous link",file=sys.stderr)
     OUT.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n")
-    if len(rows)!=len(SOURCES):raise SystemExit("Waiting for all five feeds; see warnings above.")
+    if len(rows)!=len(SOURCES):raise SystemExit("Waiting for all configured feeds; see warnings above.")
 if __name__=="__main__":main()
