@@ -1,0 +1,18 @@
+[
+  {
+    "heading": "Lukas Saul · Hefei University of Technology",
+    "owner": "lukassaul",
+    "type": "user",
+    "limit": 5,
+    "exclude": [
+      "saultheory"
+    ]
+  },
+  {
+    "heading": "Vermont Secure Computing",
+    "owner": "Vermont-Secure-Computing",
+    "type": "org",
+    "limit": 5,
+    "exclude": []
+  }
+]

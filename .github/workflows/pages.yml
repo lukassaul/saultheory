@@ -25,13 +25,17 @@ jobs:
           node-version: '22'
       - name: Refresh physics headlines
         run: python scripts/refresh_trending.py
+      - name: Refresh recent public GitHub projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/refresh_projects.py
       - name: Preserve latest successful links
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/trending.json
+          git add data/trending.json data/projects.json
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh trending physics links"
+            git commit -m "Refresh physics and public projects"
             git push
           fi
       - name: Generate the static site

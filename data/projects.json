@@ -1,0 +1,84 @@
+[
+  {
+    "heading": "Lukas Saul · Hefei University of Technology",
+    "owner": "lukassaul",
+    "projects": [
+      {
+        "name": "space-nose-consortium",
+        "description": "An interdisciplinary initiative to extend human olfactory perception beyond Earth through space science, molecular engineering and the technologies of tomorrow.",
+        "url": "https://spacenose.org/",
+        "repository": "https://github.com/lukassaul/space-nose-consortium",
+        "pushed_at": "2026-12-17T02:17:53Z"
+      },
+      {
+        "name": "fractal-explorer",
+        "description": "Big bad fractal explorer in rust",
+        "url": "https://lukassaul.github.io/fractal-explorer/",
+        "repository": "https://github.com/lukassaul/fractal-explorer",
+        "pushed_at": "2026-12-15T18:25:17Z"
+      },
+      {
+        "name": "gyrons",
+        "description": "Home for some subspace mechanics projects",
+        "url": "https://gyrons.org/",
+        "repository": "https://github.com/lukassaul/gyrons",
+        "pushed_at": "2026-12-14T20:24:47Z"
+      },
+      {
+        "name": "rocks2space.org",
+        "description": "Public-facing website for Rocks2Space, an open, interdisciplinary research initiative. The research and strategy documents live separately in rocks-to-space.",
+        "url": "https://rocks2space.org/",
+        "repository": "https://github.com/lukassaul/rocks2space.org",
+        "pushed_at": "2026-12-14T19:27:24Z"
+      },
+      {
+        "name": "decentralized-clock",
+        "description": "A fully decentralized consensus clock.",
+        "url": "https://github.com/lukassaul/decentralized-clock#readme",
+        "repository": "https://github.com/lukassaul/decentralized-clock",
+        "pushed_at": "2026-12-10T03:46:29Z"
+      }
+    ]
+  },
+  {
+    "heading": "Vermont Secure Computing",
+    "owner": "Vermont-Secure-Computing",
+    "projects": [
+      {
+        "name": "solb.in",
+        "description": "Solana transaction decoder and tool",
+        "url": "https://github.com/Vermont-Secure-Computing/solb.in#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/solb.in",
+        "pushed_at": "2026-12-20T12:42:25Z"
+      },
+      {
+        "name": "glacial-worker",
+        "description": "LLM inference in C/C++ for Glacial Network",
+        "url": "https://github.com/Vermont-Secure-Computing/glacial-worker#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/glacial-worker",
+        "pushed_at": "2026-12-19T11:58:14Z"
+      },
+      {
+        "name": "bitbet",
+        "description": "Smart contract betting platform using Truth.it network",
+        "url": "https://github.com/Vermont-Secure-Computing/bitbet#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/bitbet",
+        "pushed_at": "2026-12-18T10:40:16Z"
+      },
+      {
+        "name": "truth-net",
+        "description": "Distributed Truth Network, no cap",
+        "url": "https://github.com/Vermont-Secure-Computing/truth-net#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/truth-net",
+        "pushed_at": "2026-12-16T08:45:23Z"
+      },
+      {
+        "name": "decentralized-clock",
+        "description": "A fully decentralized consensus clock built with proof of work blockchains.",
+        "url": "https://sovereigntime.org/",
+        "repository": "https://github.com/Vermont-Secure-Computing/decentralized-clock",
+        "pushed_at": "2026-12-14T20:27:52Z"
+      }
+    ]
+  }
+]
