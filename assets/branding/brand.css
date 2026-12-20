@@ -1,0 +1,83 @@
+/* Saul Theory: wordmark assembled over the original site's photograph. */
+@font-face {
+  font-family: "Saul Script";
+  src: url("script-s.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0053;
+}
+header { padding-top: 18px; }
+.masthead { align-items: center; padding-bottom: 17px; }
+.brand.brand-mark {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  flex: 0 1 440px;
+  min-width: 290px;
+  width: min(440px, 100%);
+  height: 118px;
+  overflow: hidden;
+  padding: 8px 16px;
+  background: #101e2c;
+  border-radius: 2px;
+  color: #f7f3e7;
+  text-decoration: none;
+  line-height: 1;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+.brand-mark .brand-backdrop {
+  position: absolute;
+  z-index: -2;
+  right: 0;
+  top: 0;
+  width: 68%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 76%;
+}
+.brand-mark:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #101e2c 4%, rgba(16,30,44,.96) 24%, rgba(16,30,44,.67) 49%, rgba(16,30,44,.07) 80%);
+}
+.brand-mark .brand-initial {
+  position: relative;
+  display: block;
+  flex: none;
+  padding-right: 2px;
+  margin-right: -6px;
+  font: normal 96px/.92 "Saul Script", "Brush Script MT", cursive;
+  color: #faf4e5;
+  text-shadow: 0 2px 6px #101e2c;
+}
+.brand-mark .brand-apostrophe {
+  position: absolute;
+  right: -2px;
+  top: 2px;
+  font: 400 28px/1 Georgia, serif;
+  color: #e8c68a;
+}
+.brand-mark .brand-wordmark {
+  font: 700 40px/1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.055em;
+  color: #faf4e5;
+  text-shadow: 0 1px 5px #101e2c;
+  transform: translateY(3px);
+}
+.brand-mark:hover .brand-wordmark { color: #fff; }
+.brand-mark:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+@media (max-width: 850px) {
+  .masthead { align-items: flex-start; gap: 12px; }
+  .brand.brand-mark { flex: 0 0 auto; max-width: 100%; }
+}
+@media (max-width: 480px) {
+  .brand.brand-mark { height: 104px; min-width: 0; padding: 7px 12px; }
+  .brand-mark .brand-initial { font-size: 80px; }
+  .brand-mark .brand-wordmark { font-size: 34px; }
+  .brand-mark .brand-apostrophe { font-size: 24px; }
+}
