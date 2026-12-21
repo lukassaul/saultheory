@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-21T03:49:55Z",
+    "updated_at": "2026-12-21T03:50:48Z",
     "items": [
       {
         "name": "Kuaizhou 11 | Unknown Payload",
@@ -111,14 +111,14 @@
     "updated_at": "2026-12-21T03:49:45Z"
   },
   "silver": {
-    "cny_per_gram": 9.27036235395395,
-    "usd_per_troy_ounce": 43.011501,
+    "cny_per_gram": 9.267452669593517,
+    "usd_per_troy_ounce": 42.998001,
     "usd_cny": 6.7038,
     "fx_date": "2026-12-18",
-    "updated_at": "2026-12-21T03:49:32Z"
+    "updated_at": "2026-12-21T03:50:32Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3653.169922,
-    "updated_at": "2026-12-21T03:49:33Z"
+    "usd_per_troy_ounce": 3652.929932,
+    "updated_at": "2026-12-21T03:50:33Z"
   }
 }

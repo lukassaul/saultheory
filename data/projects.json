@@ -9,7 +9,7 @@
         "description": "Frank Zappa's teenage dance version of the Online Encyclopedia of Integer Sequences",
         "url": "https://lukassaul.github.io/12345.dance/",
         "repository": "https://github.com/lukassaul/12345.dance",
-        "pushed_at": "2026-12-21T03:29:52Z"
+        "pushed_at": "2026-12-21T03:47:11Z"
       },
       {
         "name": "space-nose-consortium",
@@ -17,6 +17,13 @@
         "url": "https://spacenose.org/",
         "repository": "https://github.com/lukassaul/space-nose-consortium",
         "pushed_at": "2026-12-17T02:17:53Z"
+      },
+      {
+        "name": "oeis-analytic-continuation",
+        "description": "Private research survey of A000001–A010000, seeking structurally justified complex-index continuations and substantive mathematical results. The empirical fitting survey is a…",
+        "url": "https://github.com/lukassaul/oeis-analytic-continuation#readme",
+        "repository": "https://github.com/lukassaul/oeis-analytic-continuation",
+        "pushed_at": "2026-12-16T13:43:18Z"
       },
       {
         "name": "fractal-explorer",
@@ -94,6 +101,13 @@
         "url": "https://github.com/lukassaul/mechanical-orchestra#readme",
         "repository": "https://github.com/lukassaul/mechanical-orchestra",
         "pushed_at": "2026-12-08T06:21:45Z"
+      },
+      {
+        "name": "oeis-fitting-survey",
+        "description": "A survey of OEIS sequences and their fitting characteristics",
+        "url": "https://github.com/lukassaul/oeis-fitting-survey#readme",
+        "repository": "https://github.com/lukassaul/oeis-fitting-survey",
+        "pushed_at": "2026-12-07T13:40:38Z"
       },
       {
         "name": "gaia-harmonic-survey",
