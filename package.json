@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test scripts/posts.test.mjs"
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "katex": "0.16.28",

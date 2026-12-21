@@ -1,0 +1,119 @@
+{
+  "launches": {
+    "updated_at": "2026-12-21T03:25:50Z",
+    "items": [
+      {
+        "name": "Kuaizhou 11 | Unknown Payload",
+        "net": "2026-12-21T18:35:00Z",
+        "window_start": "2026-12-21T18:28:00Z",
+        "window_end": "2026-12-21T18:50:00Z",
+        "precision": "Hour",
+        "status": "Go",
+        "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+      },
+      {
+        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+        "net": "2026-12-21T21:00:00Z",
+        "window_start": "2026-12-21T21:00:00Z",
+        "window_end": "2026-12-21T22:15:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "SpaceX Starbase, TX, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+      },
+      {
+        "name": "Ariane 62 | Metop-SG B1",
+        "net": "2026-12-22T00:36:00Z",
+        "window_start": "2026-12-22T00:36:00Z",
+        "window_end": "2026-12-22T00:36:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Guiana Space Centre, French Guiana",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+      },
+      {
+        "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+        "net": "2026-12-23T01:45:00Z",
+        "window_start": "2026-12-23T01:45:00Z",
+        "window_end": "2026-12-23T01:45:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
+      },
+      {
+        "name": "Vega-C | IRIDE 1",
+        "net": "2026-12-23T09:44:25Z",
+        "window_start": "2026-12-23T09:44:25Z",
+        "window_end": "2026-12-23T09:44:25Z",
+        "precision": "Second",
+        "status": "Go",
+        "site": "Guiana Space Centre, French Guiana",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+      },
+      {
+        "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+        "net": "2026-12-23T20:02:00Z",
+        "window_start": "2026-12-23T20:02:00Z",
+        "window_end": "2026-12-24T00:02:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+      },
+      {
+        "name": "Long March 2C | Unknown Payload",
+        "net": "2026-12-24T14:25:00Z",
+        "window_start": "2026-12-24T14:21:00Z",
+        "window_end": "2026-12-24T14:46:00Z",
+        "precision": "Hour",
+        "status": "Go",
+        "site": "Xichang Satellite Launch Center, People's Republic of China",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
+      },
+      {
+        "name": "Long March 4B | Unknown Payload",
+        "net": "2026-12-26T11:40:00Z",
+        "window_start": "2026-12-26T11:32:00Z",
+        "window_end": "2026-12-26T11:54:00Z",
+        "precision": "Hour",
+        "status": "Go",
+        "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
+      },
+      {
+        "name": "Smart Dragon 3 | Unknown Payload",
+        "net": "2026-12-27T00:00:00Z",
+        "window_start": "2026-12-27T00:00:00Z",
+        "window_end": "2026-12-27T04:00:00Z",
+        "precision": "Hour",
+        "status": "TBC",
+        "site": "Haiyang Oriental Spaceport",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+      },
+      {
+        "name": "Falcon 9 Block 5 | USSF-494",
+        "net": "2026-12-28T01:48:00Z",
+        "window_start": "2026-12-28T01:48:00Z",
+        "window_end": "2026-12-28T05:48:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+      }
+    ]
+  },
+  "bitcoin": {
+    "cny": 306738.0,
+    "change_24h": -1.2173969355990746,
+    "updated_at": "2026-12-21T03:25:27Z"
+  },
+  "silver": {
+    "cny_per_gram": 9.237278380647144,
+    "usd_per_troy_ounce": 42.858002,
+    "usd_cny": 6.7038,
+    "fx_date": "2026-12-18",
+    "updated_at": "2026-12-21T03:25:32Z"
+  }
+}

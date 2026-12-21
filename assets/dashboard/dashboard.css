@@ -1,0 +1,23 @@
+.live-panel{font-size:11px;line-height:1.35;min-height:84px}
+.live-panel p{margin:2px 0;overflow-wrap:anywhere}
+.live-panel .live-value{font-size:12px;font-weight:650}
+.live-panel .live-muted{color:var(--muted);font-size:10px}
+.live-panel button,.live-panel input,.live-panel select{font:inherit}
+.live-panel button{border:1px solid var(--line);background:#fff;color:var(--green);padding:2px 5px;border-radius:2px;cursor:pointer}
+.live-panel button:disabled{opacity:.6;cursor:wait}
+.live-panel button:hover{text-decoration:underline}
+.live-panel .visitor-status{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;font-size:10px}
+.live-panel .visitor-status #visitor-ip{overflow-wrap:anywhere;min-width:0}
+.live-panel .weather-actions{display:flex;gap:6px;align-items:start;flex-wrap:wrap;margin-top:3px}
+.live-panel .weather-actions details{font-size:10px;flex:1}
+.live-panel summary{cursor:pointer;color:var(--green)}
+.live-panel .weather-actions summary{white-space:nowrap;line-height:1.6}
+.live-panel #weather-city-form,.live-panel #weather-city-results{display:flex;gap:3px;flex-wrap:wrap;margin-top:3px}
+.live-panel #weather-city-input,.live-panel #weather-city-results select{min-width:0;max-width:100%;width:100%;border:1px solid var(--line);padding:3px;background:white;color:var(--ink)}
+.live-panel .price-line{display:flex;align-items:baseline;justify-content:space-between;gap:5px}
+.live-panel .price-line strong{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.live-panel .price-line span{font-size:10px;color:var(--muted)}
+.live-panel .market-up{color:#31665e}.live-panel .market-down{color:#a63d33}
+.live-panel .launch-countdown{font-weight:700;color:var(--green)}
+.live-panel .chart-detail{margin-top:3px}
+.live-panel .chart-detail p{font-size:10px}

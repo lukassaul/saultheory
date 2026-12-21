@@ -39,13 +39,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/refresh_metrics.py
+      - name: Refresh launch and market dashboard
+        run: python scripts/refresh_dashboard.py
       - name: Preserve latest successful links
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/trending.json data/projects.json data/metrics.json
+          git add data/trending.json data/projects.json data/metrics.json data/dashboard.json
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh physics, projects and research metrics"
+            git commit -m "Refresh public dashboard snapshots"
             git push
           fi
       - name: Generate the static site

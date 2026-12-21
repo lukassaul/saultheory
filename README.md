@@ -16,6 +16,12 @@ The workflow runs on pushes to main, on demand, and every two hours. It fetches:
 
 Each source appears as exactly one title hyperlink. The Recent work section lists every public repository pushed within the previous two years per configured GitHub owner (ten visible by default; expand to see the rest), excluding archived repositories and the Saul Theory site itself. Projects link to the repository homepage, then GitHub Pages when available, otherwise the repository README. On fetch failures, it retains the previous successful link rather than showing a guessed or broken URL. GitHub's scheduled runs may be delayed; scheduled workflows in inactive public repositories may be disabled.
 
+## Live dashboard
+
+The homepage includes the next estimated orbital launch window (The Space Devs), bitcoin in CNY (CoinGecko), and silver spot in CNY per gram (Gold API USD/troy ounce converted with Frankfurter USD/CNY). GitHub Actions refreshes the shared public snapshots every two hours; the last successful data is retained on an API failure. Quote times and exchange-rate date are shown in the panel details.
+
+The weather panel uses Open-Meteo only when a visitor chooses a city or grants browser geolocation permission. Browser coordinates are rounded to two decimal places. The OS is inferred client-side and may be inaccurate. Public IP lookup uses ipify only after clicking Show IP. Visitor coordinates, IP and OS are not stored by the dashboard or included in the repository snapshots.
+
 ## Publish a new article
 
 1. Copy [`templates/new-article.md`](templates/new-article.md) to `posts/YYYY-MM-DD-your-slug.md`, for example `posts/2026-12-20-solar-wind.md`.
@@ -47,6 +53,7 @@ Requires Node.js 22+ and Python 3.12+. Install the pinned Node dependencies once
     python scripts/refresh_trending.py
     python scripts/refresh_projects.py
     python scripts/refresh_metrics.py
+    python scripts/refresh_dashboard.py
     node scripts/build.mjs
     python -m http.server 8000 --directory _site
 
