@@ -5,6 +5,13 @@
     "visible_limit": 10,
     "projects": [
       {
+        "name": "12345.dance",
+        "description": "Frank Zappa's teenage dance version of the Online Encyclopedia of Integer Sequences",
+        "url": "https://lukassaul.github.io/12345.dance/",
+        "repository": "https://github.com/lukassaul/12345.dance",
+        "pushed_at": "2026-12-21T03:03:44Z"
+      },
+      {
         "name": "space-nose-consortium",
         "description": "An interdisciplinary initiative to extend human olfactory perception beyond Earth through space science, molecular engineering and the technologies of tomorrow.",
         "url": "https://spacenose.org/",

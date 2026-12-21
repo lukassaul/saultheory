@@ -67,7 +67,7 @@
       },
       {
         "label": "2026-12-01",
-        "personal": 77,
+        "personal": 76,
         "vermont": 7
       },
       {
@@ -78,12 +78,12 @@
       {
         "label": "2026-12-15",
         "personal": 7,
-        "vermont": 6
+        "vermont": 7
       }
     ],
     "totals": {
-      "personal": 118,
-      "vermont": 74
+      "personal": 117,
+      "vermont": 75
     }
   }
 }
