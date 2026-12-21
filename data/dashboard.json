@@ -1,32 +1,22 @@
 {
   "launches": {
-    "updated_at": "2026-12-21T09:02:12Z",
+    "updated_at": "2026-12-21T19:51:13Z",
     "items": [
       {
-        "name": "Kuaizhou 11 | Unknown Payload",
-        "net": "2026-12-21T18:35:00Z",
-        "window_start": "2026-12-21T18:28:00Z",
-        "window_end": "2026-12-21T18:50:00Z",
-        "precision": "Hour",
-        "status": "Go",
-        "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
-      },
-      {
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:00:00Z",
+        "net": "2026-12-21T21:10:35Z",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "precision": "Minute",
+        "precision": "Second",
         "status": "Go",
         "site": "SpaceX Starbase, TX, USA",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
       },
       {
         "name": "Ariane 62 | Metop-SG B1",
-        "net": "2026-12-22T00:36:00Z",
-        "window_start": "2026-12-22T00:36:00Z",
-        "window_end": "2026-12-22T00:36:00Z",
+        "net": "2026-12-23T00:36:00Z",
+        "window_start": "2026-12-23T00:36:00Z",
+        "window_end": "2026-12-23T00:36:00Z",
         "precision": "Minute",
         "status": "Go",
         "site": "Guiana Space Centre, French Guiana",
@@ -101,24 +91,34 @@
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+      },
+      {
+        "name": "Long March 12 | SatNet LEO Group TBD?",
+        "net": "2026-12-28T20:00:00Z",
+        "window_start": "2026-12-28T20:00:00Z",
+        "window_end": "2026-12-28T23:00:00Z",
+        "precision": "Hour",
+        "status": "TBC",
+        "site": "Wenchang Space Launch Site, People's Republic of China",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
       }
     ]
   },
   "bitcoin": {
-    "cny": 303879.0,
-    "usd": 45304.0,
-    "change_24h": -2.727214238185277,
-    "updated_at": "2026-12-21T09:01:47Z"
+    "cny": 300678.0,
+    "usd": 44831.0,
+    "change_24h": -4.367304245076474,
+    "updated_at": "2026-12-21T19:50:57Z"
   },
   "silver": {
-    "cny_per_gram": 9.228441345946251,
-    "usd_per_troy_ounce": 42.817001,
-    "usd_cny": 6.7038,
-    "fx_date": "2026-12-18",
-    "updated_at": "2026-12-21T09:02:02Z"
+    "cny_per_gram": 9.07315314050036,
+    "usd_per_troy_ounce": 42.094002,
+    "usd_cny": 6.7042,
+    "fx_date": "2026-12-21",
+    "updated_at": "2026-12-21T19:51:04Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3649.199951,
-    "updated_at": "2026-12-21T09:02:03Z"
+    "usd_per_troy_ounce": 3619.719971,
+    "updated_at": "2026-12-21T19:51:05Z"
   }
 }
