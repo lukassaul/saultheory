@@ -118,7 +118,8 @@ if(launchData){
     const item=launches.find(x=>Date.parse(x.window_end||x.net)>now);
     if(!item){name.textContent='No upcoming window in snapshot';name.removeAttribute('href');when.textContent='Awaiting refresh';site.textContent='';countdown.textContent='';return}
     name.textContent=item.name;
-    if(item.url?.startsWith('https://ll.thespacedevs.com/'))name.href=item.url;else name.removeAttribute('href');
+    const id=item.url?.match(/^https:\/\/ll\.thespacedevs\.com\/2\.3\.0\/launches\/([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})\//i)?.[1];
+    name.href=id?'https://spaceecon.com/en/launches/'+id:'https://www.nextspaceflight.com/launches/';
     site.textContent=item.site;
     const start=Date.parse(item.window_start||item.net),end=Date.parse(item.window_end||item.net),net=Date.parse(item.net);
     const precise=['Minute','Second','Hour'].includes(item.precision);

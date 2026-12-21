@@ -12,7 +12,7 @@ test('visitor dashboard makes no automatic IP or location requests', async()=>{
     if(!nodes.has(id))nodes.set(id,{textContent:'',disabled:false,hidden:false,open:false,handlers:{},addEventListener(name,fn){this.handlers[name]=fn},removeAttribute(){},setAttribute(){}});
     return nodes.get(id);
   }
-  element('launch-data').textContent=JSON.stringify([{name:'Test orbital launch',net:new Date(Date.now()+3600000).toISOString(),window_end:new Date(Date.now()+7200000).toISOString(),precision:'Minute',status:'Go',site:'Test launch site'}]);
+  element('launch-data').textContent=JSON.stringify([{name:'Test orbital launch',net:new Date(Date.now()+3600000).toISOString(),window_end:new Date(Date.now()+7200000).toISOString(),precision:'Minute',status:'Go',site:'Test launch site',url:'https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json'}]);
   const context={document:{getElementById:element},navigator:{userAgent:'Mozilla/5.0 (Linux; Android 15)',geolocation:{getCurrentPosition(success){asked++;success({coords:{latitude:12.34567,longitude:-45.6789}})}}},fetch:async(url)=>{
     requests.push(String(url));
     if(String(url).includes('ipify'))return {ok:true,json:async()=>({ip:'192.0.2.123'})};
@@ -23,6 +23,7 @@ test('visitor dashboard makes no automatic IP or location requests', async()=>{
   assert.equal(requests.length,0);
   assert.equal(element('visitor-os').textContent,'Android');
   assert.equal(element('launch-name').textContent,'Test orbital launch');
+  assert.equal(element('launch-name').href,'https://spaceecon.com/en/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb');
   await element('show-ip').handlers.click();
   assert.equal(requests.length,1);
   assert.equal(element('visitor-ip').textContent,'192.0.2.123');
