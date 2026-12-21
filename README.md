@@ -18,7 +18,7 @@ Each source appears as exactly one title hyperlink. The Recent work section list
 
 ## Live dashboard
 
-The homepage includes the next estimated orbital launch window (The Space Devs), bitcoin in CNY (CoinGecko), and silver spot in CNY per gram (Gold API USD/troy ounce converted with Frankfurter USD/CNY). GitHub Actions refreshes the shared public snapshots every two hours; the last successful data is retained on an API failure. Quote times and exchange-rate date are shown in the panel details.
+The homepage includes the next estimated orbital launch window (The Space Devs), bitcoin in CNY (CoinGecko), silver spot in CNY per gram (Gold API USD/troy ounce converted with Frankfurter USD/CNY), satoshis per US dollar (100 million divided by BTC/USD), and gold priced in silver (XAU/XAG spot ratio). GitHub Actions refreshes the shared public snapshots every two hours; the last successful data is retained on an API failure. Quote times and exchange-rate date are shown in the panel details.
 
 The weather panel uses Open-Meteo only when a visitor chooses a city or grants browser geolocation permission. Browser coordinates are rounded to two decimal places. The OS is inferred client-side and may be inaccurate. Public IP lookup uses ipify only after clicking Show IP. Visitor coordinates, IP and OS are not stored by the dashboard or included in the repository snapshots.
 

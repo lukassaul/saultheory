@@ -52,8 +52,8 @@ def launches():
     return {"updated_at": iso(), "items": rows}
 
 def bitcoin():
-    item = fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=cny&include_24hr_change=true&include_last_updated_at=true")["bitcoin"]
-    return {"cny": positive(item["cny"]), "change_24h": item.get("cny_24h_change"),
+    item = fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=cny%2Cusd&include_24hr_change=true&include_last_updated_at=true")["bitcoin"]
+    return {"cny": positive(item["cny"]), "usd": positive(item["usd"]), "change_24h": item.get("cny_24h_change"),
             "updated_at": datetime.fromtimestamp(item["last_updated_at"], UTC).isoformat(timespec="seconds").replace("+00:00", "Z")}
 
 def silver():
@@ -67,10 +67,16 @@ def silver():
             "usd_per_troy_ounce": usd, "usd_cny": rate, "fx_date": fx["date"],
             "updated_at": quote["updatedAt"]}
 
+def gold():
+    quote = fetch("https://api.gold-api.com/price/XAU")
+    if quote.get("currency") != "USD" or quote.get("symbol") != "XAU":
+        raise ValueError("Unexpected gold quote currency or symbol")
+    return {"usd_per_troy_ounce": positive(quote["price"]), "updated_at": quote["updatedAt"]}
+
 def main():
     data = json.loads(OUT.read_text()) if OUT.exists() else {}
-    jobs = {"launches": launches, "bitcoin": bitcoin, "silver": silver}
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    jobs = {"launches": launches, "bitcoin": bitcoin, "silver": silver, "gold": gold}
+    with ThreadPoolExecutor(max_workers=4) as pool:
         futures = {name: pool.submit(fn) for name, fn in jobs.items()}
         for name, future in futures.items():
             try:
