@@ -1,16 +1,16 @@
 {
   "launches": {
-    "updated_at": "2026-12-22T09:01:55Z",
+    "updated_at": "2026-12-22T17:35:37Z",
     "items": [
       {
-        "name": "Ariane 62 | Metop-SG B1",
-        "net": "2026-12-23T00:36:00Z",
-        "window_start": "2026-12-23T00:36:00Z",
-        "window_end": "2026-12-23T00:36:00Z",
-        "precision": "Minute",
+        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+        "net": "2026-12-22T21:00:00Z",
+        "window_start": "2026-12-22T21:00:00Z",
+        "window_end": "2026-12-23T09:00:00Z",
+        "precision": "Day",
         "status": "Go",
-        "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+        "site": "Plesetsk Cosmodrome, Russian Federation",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
       },
       {
         "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -20,7 +20,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -30,7 +30,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
       },
       {
         "name": "Long March 2C | Unknown Payload",
@@ -40,7 +40,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Xichang Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
       },
       {
         "name": "Electron | BlackSky Gen-3 7",
@@ -50,17 +50,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
-      },
-      {
-        "name": "Vega-C | IRIDE 1",
-        "net": "2026-12-26T09:44:25Z",
-        "window_start": "2026-12-26T09:44:25Z",
-        "window_end": "2026-12-26T09:44:25Z",
-        "precision": "Second",
-        "status": "TBC",
-        "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
       {
         "name": "Long March 4B | Unknown Payload",
@@ -70,7 +60,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
       },
       {
         "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -80,7 +70,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Haiyang Oriental Spaceport",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -90,7 +80,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -100,25 +90,35 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Wenchang Space Launch Site, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/"
+      },
+      {
+        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "net": "2026-12-30T18:21:00Z",
+        "window_start": "2026-12-30T18:21:00Z",
+        "window_end": "2026-12-30T22:21:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 305184.0,
-    "usd": 45506.0,
-    "change_24h": 0.3589793987851891,
-    "updated_at": "2026-12-22T09:01:43Z"
+    "cny": 301801.0,
+    "usd": 44998.0,
+    "change_24h": 0.09287956843082638,
+    "updated_at": "2026-12-22T17:35:26Z"
   },
   "silver": {
-    "cny_per_gram": 8.93024635110889,
-    "usd_per_troy_ounce": 41.431,
-    "usd_cny": 6.7042,
-    "fx_date": "2026-12-21",
-    "updated_at": "2026-12-22T09:01:35Z"
+    "cny_per_gram": 8.86506619854794,
+    "usd_per_troy_ounce": 41.114498,
+    "usd_cny": 6.7065,
+    "fx_date": "2026-12-22",
+    "updated_at": "2026-12-22T17:35:36Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3601.659912,
-    "updated_at": "2026-12-22T09:01:36Z"
+    "usd_per_troy_ounce": 3586.679932,
+    "updated_at": "2026-12-22T17:35:36Z"
   }
 }
