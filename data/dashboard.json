@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-21T20:33:55Z",
+    "updated_at": "2026-12-22T02:11:36Z",
     "items": [
-      {
-        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:10:35Z",
-        "window_start": "2026-12-21T21:00:00Z",
-        "window_end": "2026-12-21T22:15:00Z",
-        "precision": "Second",
-        "status": "Go",
-        "site": "SpaceX Starbase, TX, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
-      },
       {
         "name": "Ariane 62 | Metop-SG B1",
         "net": "2026-12-23T00:36:00Z",
@@ -101,24 +91,34 @@
         "status": "TBC",
         "site": "Wenchang Space Launch Site, People's Republic of China",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+      },
+      {
+        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "net": "2026-12-30T18:21:00Z",
+        "window_start": "2026-12-30T18:21:00Z",
+        "window_end": "2026-12-30T22:21:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       }
     ]
   },
   "bitcoin": {
-    "cny": 298854.0,
-    "usd": 44564.0,
-    "change_24h": -4.687456452698931,
-    "updated_at": "2026-12-21T20:33:32Z"
+    "cny": 302016.0,
+    "usd": 45030.0,
+    "change_24h": -2.3419008326723034,
+    "updated_at": "2026-12-22T02:11:28Z"
   },
   "silver": {
-    "cny_per_gram": 9.049442971089329,
-    "usd_per_troy_ounce": 41.984001,
+    "cny_per_gram": 9.090504084739493,
+    "usd_per_troy_ounce": 42.1745,
     "usd_cny": 6.7042,
     "fx_date": "2026-12-21",
-    "updated_at": "2026-12-21T20:33:34Z"
+    "updated_at": "2026-12-22T02:11:34Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3614.419922,
-    "updated_at": "2026-12-21T20:33:34Z"
+    "usd_per_troy_ounce": 3614.330078,
+    "updated_at": "2026-12-22T02:11:05Z"
   }
 }
