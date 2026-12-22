@@ -1,22 +1,12 @@
 {
   "launches": {
-    "updated_at": "2026-12-22T17:35:37Z",
+    "updated_at": "2026-12-22T23:13:59Z",
     "items": [
       {
-        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-        "net": "2026-12-22T21:00:00Z",
-        "window_start": "2026-12-22T21:00:00Z",
-        "window_end": "2026-12-23T09:00:00Z",
-        "precision": "Day",
-        "status": "Go",
-        "site": "Plesetsk Cosmodrome, Russian Federation",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
-      },
-      {
         "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-        "net": "2026-12-23T01:45:00Z",
-        "window_start": "2026-12-23T01:45:00Z",
-        "window_end": "2026-12-23T01:45:00Z",
+        "net": "2026-12-23T04:45:00Z",
+        "window_start": "2026-12-23T04:45:00Z",
+        "window_end": "2026-12-23T04:45:00Z",
         "precision": "Minute",
         "status": "Go",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -101,24 +91,34 @@
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+      },
+      {
+        "name": "Vega-C | IRIDE 1",
+        "net": "2026-12-31T00:00:00Z",
+        "window_start": "2026-12-31T00:00:00Z",
+        "window_end": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": "TBD",
+        "site": "Guiana Space Centre, French Guiana",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 301801.0,
-    "usd": 44998.0,
-    "change_24h": 0.09287956843082638,
-    "updated_at": "2026-12-22T17:35:26Z"
+    "cny": 324326.0,
+    "usd": 48364.0,
+    "change_24h": 7.5365709854138245,
+    "updated_at": "2026-12-22T23:13:38Z"
   },
   "silver": {
-    "cny_per_gram": 8.86506619854794,
-    "usd_per_troy_ounce": 41.114498,
+    "cny_per_gram": 8.986675951175336,
+    "usd_per_troy_ounce": 41.678501,
     "usd_cny": 6.7065,
     "fx_date": "2026-12-22",
-    "updated_at": "2026-12-22T17:35:36Z"
+    "updated_at": "2026-12-22T23:13:36Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3586.679932,
-    "updated_at": "2026-12-22T17:35:36Z"
+    "usd_per_troy_ounce": 3605.580078,
+    "updated_at": "2026-12-22T23:13:37Z"
   }
 }
