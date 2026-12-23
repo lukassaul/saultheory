@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-23T15:50:54Z",
+    "updated_at": "2026-12-23T15:55:45Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -10,7 +10,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
       },
       {
         "name": "Long March 2C | Unknown Payload",
@@ -20,7 +20,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Xichang Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
       },
       {
         "name": "Electron | BlackSky Gen-3 7",
@@ -30,7 +30,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
       {
         "name": "Long March 4B | Unknown Payload",
@@ -40,7 +40,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
       },
       {
         "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -50,7 +50,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Haiyang Oriental Spaceport",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Vega-C | IRIDE 1",
@@ -70,7 +70,7 @@
         "precision": "Second",
         "status": "Go",
         "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -80,7 +80,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       },
       {
         "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -90,7 +90,7 @@
         "precision": "Month",
         "status": "TBD",
         "site": "Plesetsk Cosmodrome, Russian Federation",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
       },
       {
         "name": "Falcon 9 Block 5 | NROL-195",
@@ -100,25 +100,25 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 311328.0,
-    "usd": 46432.0,
-    "change_24h": 1.8824223235230804,
-    "updated_at": "2026-12-23T15:50:42Z"
+    "cny": 312585.0,
+    "usd": 46620.0,
+    "change_24h": 2.495591006046263,
+    "updated_at": "2026-12-23T15:55:41Z"
   },
   "silver": {
-    "cny_per_gram": 8.83964417141945,
-    "usd_per_troy_ounce": 41.018002,
+    "cny_per_gram": 8.844062053731562,
+    "usd_per_troy_ounce": 41.038502,
     "usd_cny": 6.703,
     "fx_date": "2026-12-23",
-    "updated_at": "2026-12-23T15:50:38Z"
+    "updated_at": "2026-12-23T15:55:38Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3583.699951,
-    "updated_at": "2026-12-23T15:50:38Z"
+    "usd_per_troy_ounce": 3581.899902,
+    "updated_at": "2026-12-23T15:55:38Z"
   }
 }
