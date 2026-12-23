@@ -180,6 +180,13 @@
     "visible_limit": 10,
     "projects": [
       {
+        "name": "bitbet",
+        "description": "Smart contract betting platform using Truth.it network",
+        "url": "https://github.com/Vermont-Secure-Computing/bitbet#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/bitbet",
+        "pushed_at": "2026-12-23T00:11:47Z"
+      },
+      {
         "name": "solb.in",
         "description": "Solana transaction decoder and tool",
         "url": "https://github.com/Vermont-Secure-Computing/solb.in#readme",
@@ -206,13 +213,6 @@
         "url": "https://github.com/Vermont-Secure-Computing/glacial-worker#readme",
         "repository": "https://github.com/Vermont-Secure-Computing/glacial-worker",
         "pushed_at": "2026-12-19T11:58:14Z"
-      },
-      {
-        "name": "bitbet",
-        "description": "Smart contract betting platform using Truth.it network",
-        "url": "https://github.com/Vermont-Secure-Computing/bitbet#readme",
-        "repository": "https://github.com/Vermont-Secure-Computing/bitbet",
-        "pushed_at": "2026-12-18T10:40:16Z"
       },
       {
         "name": "decentralized-clock",
