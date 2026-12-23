@@ -22,5 +22,9 @@
   {
     "name": "Google Scholar",
     "url": "https://scholar.google.com/citations?user=FdpW8GIAAAAJ&hl=en&oi=ao"
+  },
+  {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/search?q=lukas%20saul&l=list&p=1&s=10&sort=bestmatch"
   }
 ]
