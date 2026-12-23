@@ -180,6 +180,20 @@
     "visible_limit": 10,
     "projects": [
       {
+        "name": "vericeive-agent-kit",
+        "description": "Vericeive Agent Kit",
+        "url": "https://github.com/Vermont-Secure-Computing/vericeive-agent-kit#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/vericeive-agent-kit",
+        "pushed_at": "2026-12-23T14:54:38Z"
+      },
+      {
+        "name": "vericeive-plugin",
+        "description": "Tags: crypto, woocommerce, payments, vericeive, bitcoin",
+        "url": "https://github.com/Vermont-Secure-Computing/vericeive-plugin#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/vericeive-plugin",
+        "pushed_at": "2026-12-23T14:38:00Z"
+      },
+      {
         "name": "bitbet",
         "description": "Smart contract betting platform using Truth.it network",
         "url": "https://github.com/Vermont-Secure-Computing/bitbet#readme",
@@ -297,13 +311,6 @@
         "url": "https://github.com/Vermont-Secure-Computing/fscb-real-web#readme",
         "repository": "https://github.com/Vermont-Secure-Computing/fscb-real-web",
         "pushed_at": "2026-01-08T00:22:42Z"
-      },
-      {
-        "name": "vericeive-plugin",
-        "description": "Tags: crypto, woocommerce, payments, vericeive, bitcoin",
-        "url": "https://github.com/Vermont-Secure-Computing/vericeive-plugin#readme",
-        "repository": "https://github.com/Vermont-Secure-Computing/vericeive-plugin",
-        "pushed_at": "2025-11-07T08:37:47Z"
       },
       {
         "name": "2crow",
