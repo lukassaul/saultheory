@@ -1,13 +1,13 @@
 {
   "launches": {
-    "updated_at": "2026-12-23T15:55:45Z",
+    "updated_at": "2026-12-23T19:59:32Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-23T20:02:00Z",
+        "net": "2026-12-23T22:49:25Z",
         "window_start": "2026-12-23T20:02:00Z",
         "window_end": "2026-12-24T00:02:00Z",
-        "precision": "Minute",
+        "precision": "Second",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
@@ -23,16 +23,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
       },
       {
-        "name": "Electron | BlackSky Gen-3 7",
-        "net": "2026-12-26T05:15:00Z",
-        "window_start": "2026-12-26T05:15:00Z",
-        "window_end": "2026-12-26T15:00:00Z",
-        "precision": "Hour",
-        "status": "TBC",
-        "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
-      },
-      {
         "name": "Long March 4B | Unknown Payload",
         "net": "2026-12-26T11:40:00Z",
         "window_start": "2026-12-26T11:32:00Z",
@@ -41,6 +31,16 @@
         "status": "Go",
         "site": "Jiuquan Satellite Launch Center, People's Republic of China",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+      },
+      {
+        "name": "Electron | BlackSky Gen-3 7",
+        "net": "2026-12-26T12:45:00Z",
+        "window_start": "2026-12-26T12:45:00Z",
+        "window_end": "2026-12-26T15:00:00Z",
+        "precision": "Hour",
+        "status": "Go",
+        "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
       {
         "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 312585.0,
-    "usd": 46620.0,
-    "change_24h": 2.495591006046263,
-    "updated_at": "2026-12-23T15:55:41Z"
+    "cny": 315405.0,
+    "usd": 47034.0,
+    "change_24h": 3.6096876200654466,
+    "updated_at": "2026-12-23T19:59:27Z"
   },
   "silver": {
-    "cny_per_gram": 8.844062053731562,
-    "usd_per_troy_ounce": 41.038502,
+    "cny_per_gram": 8.99470041873261,
+    "usd_per_troy_ounce": 41.737499,
     "usd_cny": 6.703,
     "fx_date": "2026-12-23",
-    "updated_at": "2026-12-23T15:55:38Z"
+    "updated_at": "2026-12-23T19:59:08Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3581.899902,
-    "updated_at": "2026-12-23T15:55:38Z"
+    "usd_per_troy_ounce": 3611.709961,
+    "updated_at": "2026-12-23T19:59:09Z"
   }
 }
