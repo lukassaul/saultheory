@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-23T06:09:31Z",
+    "updated_at": "2026-12-23T13:56:58Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -10,7 +10,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
       },
       {
         "name": "Long March 2C | Unknown Payload",
@@ -20,7 +20,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Xichang Satellite Launch Center, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
       },
       {
         "name": "Electron | BlackSky Gen-3 7",
@@ -30,7 +30,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
       },
       {
         "name": "Long March 4B | Unknown Payload",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
         "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -80,7 +80,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
         "name": "Vega-C | IRIDE 1",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 315840.0,
-    "usd": 47081.0,
-    "change_24h": 5.1932337278285186,
-    "updated_at": "2026-12-23T06:09:13Z"
+    "cny": 313914.0,
+    "usd": 46814.0,
+    "change_24h": 3.786641560730092,
+    "updated_at": "2026-12-23T13:56:53Z"
   },
   "silver": {
-    "cny_per_gram": 8.862156204768722,
-    "usd_per_troy_ounce": 41.101002,
+    "cny_per_gram": 8.821835239541452,
+    "usd_per_troy_ounce": 40.914001,
     "usd_cny": 6.7065,
     "fx_date": "2026-12-22",
-    "updated_at": "2026-12-23T06:09:07Z"
+    "updated_at": "2026-12-23T13:56:37Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3592.870117,
-    "updated_at": "2026-12-23T06:09:07Z"
+    "usd_per_troy_ounce": 3580.790039,
+    "updated_at": "2026-12-23T13:56:38Z"
   }
 }
