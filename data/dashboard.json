@@ -1,16 +1,16 @@
 {
   "launches": {
-    "updated_at": "2026-12-26T13:17:59Z",
+    "updated_at": "2026-12-26T18:55:43Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-26T20:00:00Z",
+        "net": "2026-12-26T20:07:45Z",
         "window_start": "2026-12-26T19:18:00Z",
         "window_end": "2026-12-26T23:18:00Z",
         "precision": "Second",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
       },
       {
         "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -20,7 +20,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Haiyang Oriental Spaceport",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
       },
       {
         "name": "Electron | BlackSky Gen-3 7",
@@ -30,7 +30,7 @@
         "precision": "Hour",
         "status": "Go",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
       {
         "name": "Vega-C | IRIDE 1",
@@ -40,7 +40,7 @@
         "precision": "Second",
         "status": "Go",
         "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -50,7 +50,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       },
       {
         "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -70,7 +70,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
       },
       {
         "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -80,7 +80,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Wenchang Space Launch Site, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/"
       },
       {
         "name": "Atlas V N22 | Starliner-1",
@@ -90,7 +90,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -100,25 +100,25 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Spaceport Kii, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 330320.0,
-    "usd": 49400.0,
-    "change_24h": -0.16778029315910437,
-    "updated_at": "2026-12-26T13:17:35Z"
+    "cny": 331642.0,
+    "usd": 49598.0,
+    "change_24h": 0.2761740271363359,
+    "updated_at": "2026-12-26T18:55:19Z"
   },
   "silver": {
     "cny_per_gram": 9.152565656524933,
     "usd_per_troy_ounce": 42.622002,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-26T13:17:43Z"
+    "updated_at": "2026-12-26T18:55:43Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3636.98999,
-    "updated_at": "2026-12-26T13:17:44Z"
+    "updated_at": "2026-12-26T18:55:14Z"
   }
 }
