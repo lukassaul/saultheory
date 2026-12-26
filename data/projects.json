@@ -180,6 +180,13 @@
     "visible_limit": 10,
     "projects": [
       {
+        "name": "solb.in",
+        "description": "Solana transaction decoder and tool",
+        "url": "https://github.com/Vermont-Secure-Computing/solb.in#readme",
+        "repository": "https://github.com/Vermont-Secure-Computing/solb.in",
+        "pushed_at": "2026-12-26T02:20:12Z"
+      },
+      {
         "name": "vericeive-agent-kit",
         "description": "Vericeive Agent Kit",
         "url": "https://github.com/Vermont-Secure-Computing/vericeive-agent-kit#readme",
@@ -199,13 +206,6 @@
         "url": "https://github.com/Vermont-Secure-Computing/bitbet#readme",
         "repository": "https://github.com/Vermont-Secure-Computing/bitbet",
         "pushed_at": "2026-12-23T00:11:47Z"
-      },
-      {
-        "name": "solb.in",
-        "description": "Solana transaction decoder and tool",
-        "url": "https://github.com/Vermont-Secure-Computing/solb.in#readme",
-        "repository": "https://github.com/Vermont-Secure-Computing/solb.in",
-        "pushed_at": "2026-12-22T13:19:05Z"
       },
       {
         "name": "truth-net",
