@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-27T18:55:02Z",
+    "updated_at": "2026-12-27T23:59:15Z",
     "items": [
       {
         "name": "Vega-C | IRIDE 1",
@@ -20,7 +20,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -80,7 +80,7 @@
         "precision": "Day",
         "status": "TBD",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
       },
       {
         "name": "Ariane 62 | Metop-SG B1",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 336374.0,
-    "usd": 50160.0,
-    "change_24h": 1.4256336980953435,
-    "updated_at": "2026-12-27T18:54:32Z"
+    "cny": 330290.0,
+    "usd": 49253.0,
+    "change_24h": 0.24563848750617256,
+    "updated_at": "2026-12-27T23:58:52Z"
   },
   "silver": {
-    "cny_per_gram": 9.152565656524933,
-    "usd_per_troy_ounce": 42.622002,
+    "cny_per_gram": 9.139895682015846,
+    "usd_per_troy_ounce": 42.563,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-27T18:54:45Z"
+    "updated_at": "2026-12-27T23:58:46Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3636.98999,
-    "updated_at": "2026-12-27T18:54:46Z"
+    "usd_per_troy_ounce": 3625.929932,
+    "updated_at": "2026-12-27T23:58:46Z"
   }
 }

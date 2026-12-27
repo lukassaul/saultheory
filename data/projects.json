@@ -5,6 +5,13 @@
     "visible_limit": 10,
     "projects": [
       {
+        "name": "gyrons",
+        "description": "Home for some subspace mechanics projects",
+        "url": "https://gyrons.org/",
+        "repository": "https://github.com/lukassaul/gyrons",
+        "pushed_at": "2026-12-27T22:12:42Z"
+      },
+      {
         "name": "12345.dance",
         "description": "Frank Zappa's teenage dance version of the Online Encyclopedia of Integer Sequences",
         "url": "http://12345.dance/",
@@ -31,13 +38,6 @@
         "url": "https://lukassaul.github.io/fractal-explorer/",
         "repository": "https://github.com/lukassaul/fractal-explorer",
         "pushed_at": "2026-12-15T18:25:17Z"
-      },
-      {
-        "name": "gyrons",
-        "description": "Home for some subspace mechanics projects",
-        "url": "https://gyrons.org/",
-        "repository": "https://github.com/lukassaul/gyrons",
-        "pushed_at": "2026-12-14T20:24:47Z"
       },
       {
         "name": "rocks2space.org",
