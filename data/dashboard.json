@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-27T05:54:09Z",
+    "updated_at": "2026-12-27T13:28:59Z",
     "items": [
-      {
-        "name": "Electron | BlackSky Gen-3 7",
-        "net": "2026-12-27T12:15:00Z",
-        "window_start": "2026-12-27T12:15:00Z",
-        "window_end": "2026-12-27T15:00:00Z",
-        "precision": "Hour",
-        "status": "Go",
-        "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
-      },
       {
         "name": "Vega-C | IRIDE 1",
         "net": "2026-12-28T09:44:25Z",
@@ -20,7 +10,7 @@
         "precision": "Second",
         "status": "Go",
         "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -50,7 +40,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
       },
       {
         "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -60,7 +50,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Wenchang Space Launch Site, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
       },
       {
         "name": "Atlas V N22 | Starliner-1",
@@ -70,7 +60,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -101,24 +91,34 @@
         "status": "TBD",
         "site": "Guiana Space Centre, French Guiana",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
+      },
+      {
+        "name": "Astra Rocket 4 | Maiden Flight",
+        "net": "2027-01-31T00:00:00Z",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "precision": "Quarter 1",
+        "status": "TBD",
+        "site": "Wallops Flight Facility, Virginia, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 329053.0,
-    "usd": 49211.0,
-    "change_24h": 0.5073931962133361,
-    "updated_at": "2026-12-27T05:53:58Z"
+    "cny": 334242.0,
+    "usd": 49843.0,
+    "change_24h": 1.4036147219208701,
+    "updated_at": "2026-12-27T13:28:34Z"
   },
   "silver": {
     "cny_per_gram": 9.152565656524933,
     "usd_per_troy_ounce": 42.622002,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-27T05:53:44Z"
+    "updated_at": "2026-12-27T13:28:45Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3636.98999,
-    "updated_at": "2026-12-27T05:53:45Z"
+    "updated_at": "2026-12-27T13:28:45Z"
   }
 }
