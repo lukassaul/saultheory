@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-27T13:28:59Z",
+    "updated_at": "2026-12-27T18:55:02Z",
     "items": [
       {
         "name": "Vega-C | IRIDE 1",
@@ -10,7 +10,7 @@
         "precision": "Second",
         "status": "Go",
         "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -20,7 +20,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -40,7 +40,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
       },
       {
         "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -50,7 +50,7 @@
         "precision": "Hour",
         "status": "TBC",
         "site": "Wenchang Space Launch Site, People's Republic of China",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/"
       },
       {
         "name": "Atlas V N22 | Starliner-1",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -70,7 +70,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Spaceport Kii, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
       },
       {
         "name": "Electron | Aspera",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 334242.0,
-    "usd": 49843.0,
-    "change_24h": 1.4036147219208701,
-    "updated_at": "2026-12-27T13:28:34Z"
+    "cny": 336374.0,
+    "usd": 50160.0,
+    "change_24h": 1.4256336980953435,
+    "updated_at": "2026-12-27T18:54:32Z"
   },
   "silver": {
     "cny_per_gram": 9.152565656524933,
     "usd_per_troy_ounce": 42.622002,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-27T13:28:45Z"
+    "updated_at": "2026-12-27T18:54:45Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3636.98999,
-    "updated_at": "2026-12-27T13:28:45Z"
+    "updated_at": "2026-12-27T18:54:46Z"
   }
 }
