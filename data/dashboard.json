@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-26T23:43:43Z",
+    "updated_at": "2026-12-27T05:54:09Z",
     "items": [
-      {
-        "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-        "net": "2026-12-27T00:50:00Z",
-        "window_start": "2026-12-27T00:41:00Z",
-        "window_end": "2026-12-27T01:02:00Z",
-        "precision": "Hour",
-        "status": "Go",
-        "site": "Haiyang Oriental Spaceport",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
-      },
       {
         "name": "Electron | BlackSky Gen-3 7",
         "net": "2026-12-27T12:15:00Z",
@@ -90,7 +80,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Spaceport Kii, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json"
       },
       {
         "name": "Electron | Aspera",
@@ -101,24 +91,34 @@
         "status": "TBD",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+      },
+      {
+        "name": "Ariane 62 | Metop-SG B1",
+        "net": "2027-01-31T00:00:00Z",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": "TBD",
+        "site": "Guiana Space Centre, French Guiana",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 329585.0,
-    "usd": 49290.0,
-    "change_24h": -1.3205392576218233,
-    "updated_at": "2026-12-26T23:43:39Z"
+    "cny": 329053.0,
+    "usd": 49211.0,
+    "change_24h": 0.5073931962133361,
+    "updated_at": "2026-12-27T05:53:58Z"
   },
   "silver": {
     "cny_per_gram": 9.152565656524933,
     "usd_per_troy_ounce": 42.622002,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-26T23:43:14Z"
+    "updated_at": "2026-12-27T05:53:44Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3636.98999,
-    "updated_at": "2026-12-26T23:43:14Z"
+    "updated_at": "2026-12-27T05:53:45Z"
   }
 }
