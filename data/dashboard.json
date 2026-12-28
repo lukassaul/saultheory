@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-28T06:49:15Z",
+    "updated_at": "2026-12-28T19:09:46Z",
     "items": [
-      {
-        "name": "Vega-C | IRIDE 1",
-        "net": "2026-12-28T09:44:25Z",
-        "window_start": "2026-12-28T09:44:25Z",
-        "window_end": "2026-12-28T09:44:25Z",
-        "precision": "Second",
-        "status": "Go",
-        "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/"
-      },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
         "net": "2026-12-30T01:20:00Z",
@@ -20,7 +10,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -30,7 +20,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       },
       {
         "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -60,7 +50,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -100,25 +90,35 @@
         "precision": "Quarter 1",
         "status": "TBD",
         "site": "Wallops Flight Facility, Virginia, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+      },
+      {
+        "name": "Falcon 9 Block 5 | NROL-195",
+        "net": "2027-01-31T00:00:00Z",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": "TBD",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 322962.0,
-    "usd": 48296.0,
-    "change_24h": -2.021598706413967,
-    "updated_at": "2026-12-28T06:48:49Z"
+    "cny": 323823.0,
+    "usd": 48433.0,
+    "change_24h": -3.7327908937136973,
+    "updated_at": "2026-12-28T19:09:33Z"
   },
   "silver": {
-    "cny_per_gram": 9.038217214674857,
-    "usd_per_troy_ounce": 42.0895,
-    "usd_cny": 6.6791,
-    "fx_date": "2026-12-24",
-    "updated_at": "2026-12-28T06:48:46Z"
+    "cny_per_gram": 8.952956321911897,
+    "usd_per_troy_ounce": 41.6675,
+    "usd_cny": 6.6831,
+    "fx_date": "2026-12-28",
+    "updated_at": "2026-12-28T19:09:21Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3608.159912,
-    "updated_at": "2026-12-28T06:48:47Z"
+    "usd_per_troy_ounce": 3589.449951,
+    "updated_at": "2026-12-28T19:09:22Z"
   }
 }
