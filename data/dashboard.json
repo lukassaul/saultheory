@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-27T23:59:15Z",
+    "updated_at": "2026-12-28T06:49:15Z",
     "items": [
       {
         "name": "Vega-C | IRIDE 1",
@@ -20,7 +20,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -30,7 +30,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
         "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -80,7 +80,7 @@
         "precision": "Day",
         "status": "TBD",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
       },
       {
         "name": "Ariane 62 | Metop-SG B1",
@@ -100,25 +100,25 @@
         "precision": "Quarter 1",
         "status": "TBD",
         "site": "Wallops Flight Facility, Virginia, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
       }
     ]
   },
   "bitcoin": {
-    "cny": 330290.0,
-    "usd": 49253.0,
-    "change_24h": 0.24563848750617256,
-    "updated_at": "2026-12-27T23:58:52Z"
+    "cny": 322962.0,
+    "usd": 48296.0,
+    "change_24h": -2.021598706413967,
+    "updated_at": "2026-12-28T06:48:49Z"
   },
   "silver": {
-    "cny_per_gram": 9.139895682015846,
-    "usd_per_troy_ounce": 42.563,
+    "cny_per_gram": 9.038217214674857,
+    "usd_per_troy_ounce": 42.0895,
     "usd_cny": 6.6791,
     "fx_date": "2026-12-24",
-    "updated_at": "2026-12-27T23:58:46Z"
+    "updated_at": "2026-12-28T06:48:46Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3625.929932,
-    "updated_at": "2026-12-27T23:58:46Z"
+    "usd_per_troy_ounce": 3608.159912,
+    "updated_at": "2026-12-28T06:48:47Z"
   }
 }
