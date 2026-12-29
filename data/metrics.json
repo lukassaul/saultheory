@@ -9,7 +9,7 @@
     ],
     "as_of": "2026-12-29",
     "works": 89,
-    "citations": 2249,
+    "citations": 2250,
     "h_index": 18,
     "yearly": [
       {
@@ -50,7 +50,7 @@
       },
       {
         "year": 2026,
-        "citations": 144
+        "citations": 145
       }
     ]
   },
@@ -77,12 +77,12 @@
       },
       {
         "label": "2026-12-23",
-        "personal": 0,
+        "personal": 1,
         "vermont": 4
       }
     ],
     "totals": {
-      "personal": 95,
+      "personal": 96,
       "vermont": 42
     }
   }
