@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-28T19:09:46Z",
+    "updated_at": "2026-12-29T03:01:00Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 323823.0,
-    "usd": 48433.0,
-    "change_24h": -3.7327908937136973,
-    "updated_at": "2026-12-28T19:09:33Z"
+    "cny": 326066.0,
+    "usd": 48822.0,
+    "change_24h": 0.48958786674328303,
+    "updated_at": "2026-12-29T03:00:52Z"
   },
   "silver": {
-    "cny_per_gram": 8.952956321911897,
-    "usd_per_troy_ounce": 41.6675,
+    "cny_per_gram": 9.086065999441582,
+    "usd_per_troy_ounce": 42.286999,
     "usd_cny": 6.6831,
     "fx_date": "2026-12-28",
-    "updated_at": "2026-12-28T19:09:21Z"
+    "updated_at": "2026-12-29T03:00:52Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3589.449951,
-    "updated_at": "2026-12-28T19:09:22Z"
+    "usd_per_troy_ounce": 3611.97998,
+    "updated_at": "2026-12-29T03:00:52Z"
   }
 }
