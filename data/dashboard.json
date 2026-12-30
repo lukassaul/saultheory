@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-30T11:48:21Z",
+    "updated_at": "2026-12-30T11:57:02Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -10,7 +10,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
         "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 325187.0,
-    "usd": 48811.0,
-    "change_24h": 0.7074800897832167,
-    "updated_at": "2026-12-30T11:47:59Z"
+    "cny": 324272.0,
+    "usd": 48674.0,
+    "change_24h": 0.6257984967140764,
+    "updated_at": "2026-12-30T11:56:42Z"
   },
   "silver": {
-    "cny_per_gram": 8.766301236374964,
-    "usd_per_troy_ounce": 40.862999,
+    "cny_per_gram": 8.762332877609362,
+    "usd_per_troy_ounce": 40.844501,
     "usd_cny": 6.6726,
     "fx_date": "2026-12-29",
-    "updated_at": "2026-12-30T11:47:54Z"
+    "updated_at": "2026-12-30T11:56:55Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3540.159912,
-    "updated_at": "2026-12-30T11:47:55Z"
+    "usd_per_troy_ounce": 3538.51001,
+    "updated_at": "2026-12-30T11:56:55Z"
   }
 }
