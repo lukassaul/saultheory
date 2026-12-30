@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-30T11:57:02Z",
+    "updated_at": "2026-12-30T19:39:25Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -10,7 +10,27 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+      },
+      {
+        "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+        "net": "2027-01-07T23:49:00Z",
+        "window_start": "2027-01-07T23:49:00Z",
+        "window_end": "2027-01-08T03:06:00Z",
+        "precision": "Minute",
+        "status": "TBC",
+        "site": "Cape Canaveral SFS, FL, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+      },
+      {
+        "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+        "net": "2027-01-10T02:45:00Z",
+        "window_start": "2027-01-10T02:45:00Z",
+        "window_end": "2027-01-10T06:45:00Z",
+        "precision": "Minute",
+        "status": "TBC",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/"
       },
       {
         "name": "H3-30 | IGS Optical Time Diversification 1",
@@ -20,7 +40,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | NROL-159",
@@ -81,44 +101,24 @@
         "status": "TBD",
         "site": "Guiana Space Centre, French Guiana",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
-      },
-      {
-        "name": "Astra Rocket 4 | Maiden Flight",
-        "net": "2027-01-31T00:00:00Z",
-        "window_start": "2027-01-31T00:00:00Z",
-        "window_end": "2027-01-31T00:00:00Z",
-        "precision": "Quarter 1",
-        "status": "TBD",
-        "site": "Wallops Flight Facility, Virginia, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
-      },
-      {
-        "name": "Falcon 9 Block 5 | NROL-195",
-        "net": "2027-01-31T00:00:00Z",
-        "window_start": "2027-01-31T00:00:00Z",
-        "window_end": "2027-01-31T00:00:00Z",
-        "precision": "Month",
-        "status": "TBD",
-        "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       }
     ]
   },
   "bitcoin": {
-    "cny": 324272.0,
-    "usd": 48674.0,
-    "change_24h": 0.6257984967140764,
-    "updated_at": "2026-12-30T11:56:42Z"
+    "cny": 321364.0,
+    "usd": 48235.0,
+    "change_24h": 0.6883534979038455,
+    "updated_at": "2026-12-30T19:39:00Z"
   },
   "silver": {
-    "cny_per_gram": 8.762332877609362,
-    "usd_per_troy_ounce": 40.844501,
-    "usd_cny": 6.6726,
-    "fx_date": "2026-12-29",
-    "updated_at": "2026-12-30T11:56:55Z"
+    "cny_per_gram": 8.670257271688675,
+    "usd_per_troy_ounce": 40.479,
+    "usd_cny": 6.6621,
+    "fx_date": "2026-12-30",
+    "updated_at": "2026-12-30T19:39:25Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3538.51001,
-    "updated_at": "2026-12-30T11:56:55Z"
+    "usd_per_troy_ounce": 3524.189941,
+    "updated_at": "2026-12-30T19:38:56Z"
   }
 }
