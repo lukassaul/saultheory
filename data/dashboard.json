@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-29T21:15:29Z",
+    "updated_at": "2026-12-30T02:44:53Z",
     "items": [
-      {
-        "name": "Falcon 9 Block 5 | USSF-494",
-        "net": "2026-12-30T01:28:11Z",
-        "window_start": "2026-12-30T01:20:00Z",
-        "window_end": "2026-12-30T05:20:00Z",
-        "precision": "Second",
-        "status": "Go",
-        "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
-      },
       {
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
         "net": "2027-01-02T17:38:00Z",
@@ -23,6 +13,16 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       },
       {
+        "name": "Falcon 9 Block 5 | USSF-494",
+        "net": "2027-01-04T00:11:00Z",
+        "window_start": "2027-01-04T00:11:00Z",
+        "window_end": "2027-01-04T04:11:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
+      },
+      {
         "name": "H3-30 | IGS Optical Time Diversification 1",
         "net": "2027-01-10T23:00:00Z",
         "window_start": "2027-01-10T23:00:00Z",
@@ -30,7 +30,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | NROL-159",
@@ -60,7 +60,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
       },
       {
         "name": "KAIROS | JSDF SDA Demonstration satellite",
@@ -100,25 +100,25 @@
         "precision": "Quarter 1",
         "status": "TBD",
         "site": "Wallops Flight Facility, Virginia, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
       }
     ]
   },
   "bitcoin": {
-    "cny": 320664.0,
-    "usd": 47984.0,
-    "change_24h": -1.4985936698689981,
-    "updated_at": "2026-12-29T21:15:13Z"
+    "cny": 320630.0,
+    "usd": 48109.0,
+    "change_24h": -1.9420159318315284,
+    "updated_at": "2026-12-30T02:44:51Z"
   },
   "silver": {
-    "cny_per_gram": 8.823259348459718,
-    "usd_per_troy_ounce": 41.128502,
+    "cny_per_gram": 8.838276383468486,
+    "usd_per_troy_ounce": 41.198502,
     "usd_cny": 6.6726,
     "fx_date": "2026-12-29",
-    "updated_at": "2026-12-29T21:15:23Z"
+    "updated_at": "2026-12-30T02:44:24Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3540.290039,
-    "updated_at": "2026-12-29T21:15:24Z"
+    "usd_per_troy_ounce": 3551.25,
+    "updated_at": "2026-12-30T02:44:24Z"
   }
 }

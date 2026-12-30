@@ -7,7 +7,7 @@
       "A5165958890",
       "A5012585643"
     ],
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "works": 89,
     "citations": 2250,
     "h_index": 18,
@@ -56,29 +56,29 @@
   },
   "github": {
     "source": "GitHub public event feed",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "days": 28,
     "limited": false,
     "bins": [
       {
-        "label": "2026-12-02",
-        "personal": 63,
-        "vermont": 7
+        "label": "2026-12-03",
+        "personal": 64,
+        "vermont": 10
       },
       {
-        "label": "2026-12-09",
-        "personal": 21,
-        "vermont": 23
+        "label": "2026-12-10",
+        "personal": 23,
+        "vermont": 21
       },
       {
-        "label": "2026-12-16",
-        "personal": 11,
-        "vermont": 8
+        "label": "2026-12-17",
+        "personal": 8,
+        "vermont": 10
       },
       {
-        "label": "2026-12-23",
+        "label": "2026-12-24",
         "personal": 1,
-        "vermont": 4
+        "vermont": 1
       }
     ],
     "totals": {
