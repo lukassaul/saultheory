@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-31T15:15:38Z",
+    "updated_at": "2026-12-31T15:17:45Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -10,7 +10,7 @@
         "precision": "Minute",
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-494",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 336374.0,
-    "usd": 50456.0,
-    "change_24h": 3.319655212285623,
-    "updated_at": "2026-12-31T15:15:25Z"
+    "cny": 336191.0,
+    "usd": 50428.0,
+    "change_24h": 3.2609244823324066,
+    "updated_at": "2026-12-31T15:17:31Z"
   },
   "silver": {
-    "cny_per_gram": 9.16830656907462,
-    "usd_per_troy_ounce": 42.776001,
+    "cny_per_gram": 9.165413074222624,
+    "usd_per_troy_ounce": 42.762501,
     "usd_cny": 6.6665,
     "fx_date": "2026-12-31",
-    "updated_at": "2026-12-31T15:15:27Z"
+    "updated_at": "2026-12-31T15:17:27Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3582.469971,
-    "updated_at": "2026-12-31T15:15:27Z"
+    "usd_per_troy_ounce": 3582.399902,
+    "updated_at": "2026-12-31T15:17:27Z"
   }
 }
