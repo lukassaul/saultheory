@@ -1,17 +1,7 @@
 {
   "launches": {
-    "updated_at": "2026-12-30T19:39:25Z",
+    "updated_at": "2026-12-31T01:06:15Z",
     "items": [
-      {
-        "name": "Falcon 9 Block 5 | USSF-494",
-        "net": "2027-01-04T00:11:00Z",
-        "window_start": "2027-01-04T00:11:00Z",
-        "window_end": "2027-01-04T04:11:00Z",
-        "precision": "Minute",
-        "status": "Go",
-        "site": "Vandenberg SFB, CA, USA",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
-      },
       {
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
         "net": "2027-01-07T23:49:00Z",
@@ -21,6 +11,16 @@
         "status": "TBC",
         "site": "Cape Canaveral SFS, FL, USA",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+      },
+      {
+        "name": "Falcon 9 Block 5 | USSF-494",
+        "net": "2027-01-08T23:02:00Z",
+        "window_start": "2027-01-08T23:02:00Z",
+        "window_end": "2027-01-09T03:02:00Z",
+        "precision": "Minute",
+        "status": "Go",
+        "site": "Vandenberg SFB, CA, USA",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
@@ -40,7 +40,7 @@
         "precision": "Minute",
         "status": "Go",
         "site": "Tanegashima Space Center, Japan",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
       },
       {
         "name": "Falcon 9 Block 5 | NROL-159",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 321364.0,
-    "usd": 48235.0,
-    "change_24h": 0.6883534979038455,
-    "updated_at": "2026-12-30T19:39:00Z"
+    "cny": 343307.0,
+    "usd": 51528.0,
+    "change_24h": 7.052605995748952,
+    "updated_at": "2026-12-31T01:06:02Z"
   },
   "silver": {
-    "cny_per_gram": 8.670257271688675,
-    "usd_per_troy_ounce": 40.479,
+    "cny_per_gram": 8.618744004461261,
+    "usd_per_troy_ounce": 40.238499,
     "usd_cny": 6.6621,
     "fx_date": "2026-12-30",
-    "updated_at": "2026-12-30T19:39:25Z"
+    "updated_at": "2026-12-31T01:05:55Z"
   },
   "gold": {
-    "usd_per_troy_ounce": 3524.189941,
-    "updated_at": "2026-12-30T19:38:56Z"
+    "usd_per_troy_ounce": 3515.540039,
+    "updated_at": "2026-12-31T01:05:56Z"
   }
 }
