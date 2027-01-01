@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2026-12-31T23:40:31Z",
+    "updated_at": "2027-01-01T07:04:42Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -105,20 +105,20 @@
     ]
   },
   "bitcoin": {
-    "cny": 327929.0,
-    "usd": 49189.0,
-    "change_24h": -1.3342429643608287,
-    "updated_at": "2026-12-31T23:40:28Z"
+    "cny": 328887.0,
+    "usd": 49333.0,
+    "change_24h": -3.027687307828395,
+    "updated_at": "2027-01-01T07:04:31Z"
   },
   "silver": {
     "cny_per_gram": 9.058032265270743,
     "usd_per_troy_ounce": 42.261501,
     "usd_cny": 6.6665,
     "fx_date": "2026-12-31",
-    "updated_at": "2026-12-31T23:40:28Z"
+    "updated_at": "2027-01-01T07:04:28Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3577.629883,
-    "updated_at": "2026-12-31T23:40:28Z"
+    "updated_at": "2027-01-01T07:04:29Z"
   }
 }
