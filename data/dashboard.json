@@ -1,6 +1,6 @@
 {
   "launches": {
-    "updated_at": "2027-01-01T23:47:18Z",
+    "updated_at": "2027-01-02T06:35:31Z",
     "items": [
       {
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -90,7 +90,7 @@
         "precision": "Day",
         "status": "TBD",
         "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
       },
       {
         "name": "Ariane 62 | Metop-SG B1",
@@ -100,25 +100,25 @@
         "precision": "Month",
         "status": "TBD",
         "site": "Guiana Space Centre, French Guiana",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
       }
     ]
   },
   "bitcoin": {
-    "cny": 315094.0,
-    "usd": 47264.0,
-    "change_24h": -4.017502276448566,
-    "updated_at": "2027-01-01T23:47:12Z"
+    "cny": 312724.0,
+    "usd": 46908.0,
+    "change_24h": -5.014554020255222,
+    "updated_at": "2027-01-02T06:35:21Z"
   },
   "silver": {
     "cny_per_gram": 9.058032265270743,
     "usd_per_troy_ounce": 42.261501,
     "usd_cny": 6.6665,
     "fx_date": "2026-12-31",
-    "updated_at": "2027-01-01T23:46:59Z"
+    "updated_at": "2027-01-02T06:35:30Z"
   },
   "gold": {
     "usd_per_troy_ounce": 3577.629883,
-    "updated_at": "2027-01-01T23:47:00Z"
+    "updated_at": "2027-01-02T06:35:30Z"
   }
 }
